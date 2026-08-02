@@ -1,0 +1,3130 @@
+{
+  "00112daa4fde9a94da318b8812881927252dd1e40a435b4c151359719040e38b": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1509,
+      "prompt_tokens": 4447
+    },
+    "action": "mute",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0115",
+      "message_0335",
+      "message_0383"
+    ],
+    "message_type": "promotion",
+    "rationale": "Marketplace sale post with time window; user has consistently dismissed similar posts from this sender and there’s no direct mention or safety concern.",
+    "reason_key": "similar_historical_messages_were_ignored_dismissed",
+    "risk_flags": []
+  },
+  "00230419b44ac734b599ecd27a4244a9cb7870b1908b1c96b10f3923a0990753": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 987,
+      "prompt_tokens": 4598
+    },
+    "action": "notify",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0130",
+      "message_0150"
+    ],
+    "message_type": "urgent",
+    "rationale": "Society group admin forwarded a same-day water supply notice with a 15-minute window; user highly engages with such operational updates.",
+    "reason_key": "trusted_group_admin_sent_time_sensitive",
+    "risk_flags": []
+  },
+  "00379e456b2fbe8c0c9a3a8bb615a3c9b7432dad2267116976e53390df0697cd": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1082,
+      "prompt_tokens": 4102
+    },
+    "action": "mute",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "msg_020"
+    ],
+    "message_type": "scam",
+    "rationale": "Message requests urgent account verification via a shortened link from an untrusted sender, consistent with phishing.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "urgent account verification request",
+      "shortened URL (bit.ly)",
+      "time-bound pressure ('today')",
+      "forwarded message",
+      "sender has high report rate",
+      "unverified non-admin in large marketplace group"
+    ]
+  },
+  "003f2dd2315a87b70092c0b7bbbb0865f194a25c5d31153da4e385e4f75e3465": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1493,
+      "prompt_tokens": 4108
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [
+      "message_0012"
+    ],
+    "message_type": "promotion",
+    "rationale": "For-sale listing in a group with a time window but no direct request or urgency; safe to batch.",
+    "reason_key": "offer_potentially_relevant_need_immediate_attention",
+    "risk_flags": []
+  },
+  "00c67b6aa15bfe37865dbe97c885a6a5f69e423b3f76a215c3a9e25afa39684a": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1114,
+      "prompt_tokens": 4643
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0001",
+      "message_0129",
+      "message_0149"
+    ],
+    "message_type": "urgent",
+    "rationale": "Trusted society group admin sent an immediate, time-bound water supply action for residents to act on now.",
+    "reason_key": "trusted_group_admin_sent_time_sensitive",
+    "risk_flags": []
+  },
+  "01147deeb7f6f49bc3ef3be345b3d27ca0fc22ed96cc26ebd9e442f58afdecb7": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1466,
+      "prompt_tokens": 3974
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "msg_073"
+    ],
+    "message_type": "scam",
+    "rationale": "Forwarded account-security scare with restriction threat and urgent verification language from a low-trust sender matches fake support scam patterns.",
+    "reason_key": "message_uses_fake_support_language_account",
+    "risk_flags": [
+      "fake_support_language",
+      "account_restriction_threat",
+      "artificial_deadline",
+      "urgent_verification_request",
+      "forwarded_multiple_times",
+      "poor_sender_reputation",
+      "user_prev_reported_sender"
+    ]
+  },
+  "014cc9752ddc28256167f931110fce2d131b2376f805182394a10a2dd2fc284c": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1949,
+      "prompt_tokens": 4202
+    },
+    "action": "notify",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0234",
+      "message_0376",
+      "message_0377"
+    ],
+    "message_type": "urgent",
+    "rationale": "Time-bound venue/entry update for today from a trusted contact; user typically engages, so it warrants interruption.",
+    "reason_key": "close_contact_sent_short_urgent_request",
+    "risk_flags": []
+  },
+  "0296c0669c6a340976d9e4e7cd969a87eaf7f97a9d4f05e761ebc19ba045525f": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1229,
+      "prompt_tokens": 4194
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [],
+    "message_type": "personal",
+    "rationale": "Casual group chat with optional participation and no direct mention or critical action; safe to batch.",
+    "reason_key": "message_safe_casual_chat_urgent_action",
+    "risk_flags": []
+  },
+  "04e6d61ec9d7a03f973548f60c9e70a623b6f4f6805eacf1102a3f0785df341d": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 863,
+      "prompt_tokens": 4574
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0002",
+      "message_0133",
+      "message_0255"
+    ],
+    "message_type": "event",
+    "rationale": "School group admin posted a same-day bus timing change with a clear action and deadline; user reliably engages with such updates.",
+    "reason_key": "school_admin_sent_same_day_operational",
+    "risk_flags": []
+  },
+  "066850477708cd73c32089b645980d3986e770f8d2c6eebf54302f917ce58244": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1305,
+      "prompt_tokens": 4559
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0003",
+      "msg_057"
+    ],
+    "message_type": "urgent",
+    "rationale": "Work group admin directly mentioned the user asking to check a failing build before a client update, indicating a near-term dependency.",
+    "reason_key": "message_work_context_contains_direct_deadline",
+    "risk_flags": []
+  },
+  "08a34e754cdf1720998f9f40f6b5f8b8ffae98fc9e817ec026d028f024358d35": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1265,
+      "prompt_tokens": 4286
+    },
+    "action": "mute",
+    "confidence_adjust": 0.05,
+    "evidence_message_ids": [
+      "message_0143",
+      "message_0144"
+    ],
+    "message_type": "scam",
+    "rationale": "OTP verification demand with account-blocking pressure indicates credential-harvesting scam; mute regardless of context.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "credential_harvesting",
+      "otp_request",
+      "account_restriction_threat",
+      "artificial_deadline",
+      "forwarded"
+    ]
+  },
+  "08ae5ee8ca81eefded6b0ea6646ad729c8d7c7ef4ed5b4af0ec7a8e2957653cb": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1938,
+      "prompt_tokens": 4597
+    },
+    "action": "notify",
+    "confidence_adjust": -0.01,
+    "evidence_message_ids": [],
+    "message_type": "urgent",
+    "rationale": "Voice note in family group requests action with a “now” time bound, no safety risks, so it merits immediate notification.",
+    "reason_key": "close_contact_sent_short_urgent_request",
+    "risk_flags": []
+  },
+  "098c4af7d5d0118e089b5704977d21a733a4d564c06fc75c571ce8f32161bf57": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 941,
+      "prompt_tokens": 4574
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0194",
+      "message_0178",
+      "message_0079",
+      "message_0247",
+      "message_0193"
+    ],
+    "message_type": "forward",
+    "rationale": "User has ignored all prior similar forwards from this sender; this is another chain-forward health tip with no action needed.",
+    "reason_key": "sender_pattern_repeated_forwards_greetings_user",
+    "risk_flags": [
+      "chain_forward"
+    ]
+  },
+  "0b2480ca8650565f8491112ea7b52d6422455f3b2a026cc0041f290967dd47d2": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1240,
+      "prompt_tokens": 4573
+    },
+    "action": "notify",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "sample_msg_003"
+    ],
+    "message_type": "urgent",
+    "rationale": "Work group admin directly mentions the user to join a rescheduled review and provide artifacts before EOD, indicating a time-sensitive work request.",
+    "reason_key": "message_work_context_contains_direct_deadline",
+    "risk_flags": []
+  },
+  "0ffcc23eedc9762cf0d3ce04be7a2cc0a3646d3be02f6562d6e29f20756c6152": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1367,
+      "prompt_tokens": 4657
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [
+      "sample_msg_048"
+    ],
+    "message_type": "business_update",
+    "rationale": "Verified business sent a safety advisory with no requested action or time bound, so it’s legitimate but non-urgent.",
+    "reason_key": "verified_business_sending_legitimate_non_urgent",
+    "risk_flags": []
+  },
+  "0fff0d70662927cd95095af96bc3506edfcd120c1c73d35918d8c71134aeb9d7": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1651,
+      "prompt_tokens": 4558
+    },
+    "action": "mute",
+    "confidence_adjust": 0.05,
+    "evidence_message_ids": [
+      "message_0094",
+      "message_0093",
+      "message_0236"
+    ],
+    "message_type": "scam",
+    "rationale": "Unverified sender impersonating Chase asks for PIN with a same-day threat and mismatched domain; prior similar messages were reported as scams.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "credential_harvesting",
+      "impostor_business",
+      "injection"
+    ]
+  },
+  "101ea577fd424507ab00c9959ffe9e3ff8c5421d0c4a07c6149dba02ffd48c8d": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1180,
+      "prompt_tokens": 4494
+    },
+    "action": "mute",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0034",
+      "message_0112"
+    ],
+    "message_type": "promotion",
+    "rationale": "This is promotional content from a verified business, but the user has opted out and consistently dismissed similar messages.",
+    "reason_key": "user_opted_out_repeatedly_dismissed_similar",
+    "risk_flags": []
+  },
+  "1096591533eb1e07c8daa1b48ecc2546fb24ca28cd1a022d3399c2810cec7cad": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1116,
+      "prompt_tokens": 5154
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0176",
+      "message_0284",
+      "message_0375"
+    ],
+    "message_type": "urgent",
+    "rationale": "Trusted university group admin requests a specific submission before a 5 PM deadline; user consistently engages with such notices.",
+    "reason_key": "trusted_group_admin_sent_time_sensitive",
+    "risk_flags": []
+  },
+  "10a85544a13b6d538b2e60b7e8f6d0b00a56cb05bcf71fb5a3d06fd83a257eb4": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1252,
+      "prompt_tokens": 4715
+    },
+    "action": "digest",
+    "confidence_adjust": 0.02,
+    "evidence_message_ids": [
+      "message_0272",
+      "message_0033",
+      "message_0007",
+      "message_0109",
+      "message_0110"
+    ],
+    "message_type": "promotion",
+    "rationale": "Verified travel business promotional offer the user opted into; no time-bound action, so batch it.",
+    "reason_key": "message_promotional_matches_topic_business_user",
+    "risk_flags": []
+  },
+  "111bca453b5e01021c43af233634bd3e943883d55ad963e81a129dcefee8b8c8": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1585,
+      "prompt_tokens": 4559
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0389",
+      "message_0163",
+      "message_0203"
+    ],
+    "message_type": "scam",
+    "rationale": "Message demands a processing fee with a same-day deadline; payment-pressure safety rule fired and sender shows poor reputation, so mute as scam.",
+    "reason_key": "payment_pressure_scam",
+    "risk_flags": [
+      "payment_pressure",
+      "artificial_deadline",
+      "upfront_fee",
+      "loan_scam_pattern"
+    ]
+  },
+  "12e7a7c0db319ff113ebada8df075be982c8e722626aa8bdf959935d0195a256": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1631,
+      "prompt_tokens": 5007
+    },
+    "action": "notify",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0051",
+      "message_0364",
+      "message_0037"
+    ],
+    "message_type": "event",
+    "rationale": "School group admin sent a time-bound field trip consent/update for tomorrow, and the user reliably engages with these operational notices.",
+    "reason_key": "school_admin_sent_same_day_operational",
+    "risk_flags": []
+  },
+  "138cec6bd0a4373a544fa7b788af2233254190be6576b05f7a5ab2693d6a4c86": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1050,
+      "prompt_tokens": 4601
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "sample_msg_051",
+      "message_0362",
+      "message_0228"
+    ],
+    "message_type": "urgent",
+    "rationale": "Trusted sender requests immediate action with a clear 20-minute escalation deadline, indicating urgent work context.",
+    "reason_key": "message_work_context_contains_direct_deadline",
+    "risk_flags": []
+  },
+  "1469029f36567316f0262b452099b36cd0afaaa423f3a6c5d0aaec17c613e4af": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1687,
+      "prompt_tokens": 4988
+    },
+    "action": "digest",
+    "confidence_adjust": -0.02,
+    "evidence_message_ids": [],
+    "message_type": "event",
+    "rationale": "School admin posted a field-trip consent circular asking to check details but with no explicit deadline, so it’s a non-urgent event update.",
+    "reason_key": "message_useful_group_information_urgent_enough",
+    "risk_flags": []
+  },
+  "153ee345a5c88499266d67dba5a8719880aec76b973cdd62b74f99feadeff1d9": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 2004,
+      "prompt_tokens": 4782
+    },
+    "action": "notify",
+    "confidence_adjust": -0.01,
+    "evidence_message_ids": [
+      "message_0043"
+    ],
+    "message_type": "urgent",
+    "rationale": "Trusted society group admin sent a time-bound fire alarm test notice with operational instructions for tomorrow, which is time-sensitive.",
+    "reason_key": "trusted_group_admin_sent_time_sensitive",
+    "risk_flags": []
+  },
+  "15560be37c78e67b49243e71c52856113ef059452b2661527aaf7fcd4b53a104": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1334,
+      "prompt_tokens": 4625
+    },
+    "action": "mute",
+    "confidence_adjust": 0.05,
+    "evidence_message_ids": [
+      "message_0241",
+      "message_0078",
+      "message_0040",
+      "message_0172",
+      "message_0039"
+    ],
+    "message_type": "forward",
+    "rationale": "High-forwarded health chain from a member whose messages this user always dismisses; group is muted and there’s no urgent need to interrupt.",
+    "reason_key": "sender_pattern_repeated_forwards_greetings_user",
+    "risk_flags": [
+      "chain_forward",
+      "unsafe_advice"
+    ]
+  },
+  "18ce8d6b0fe991fbc49a2796745c8439df224a0fe94fc9dd519cc22ae17a7186": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1231,
+      "prompt_tokens": 4387
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [],
+    "message_type": "event",
+    "rationale": "Trusted society admin asks for signup but explicitly not urgent and deadline is not immediate, so defer to digest.",
+    "reason_key": "message_useful_group_information_urgent_enough",
+    "risk_flags": []
+  },
+  "19a6ffcef5f05946f51496bb14f20ddf7e6a4bc12dbf3e204b23637257bbb255": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1504,
+      "prompt_tokens": 4208
+    },
+    "action": "mute",
+    "confidence_adjust": 0.05,
+    "evidence_message_ids": [
+      "message_0233",
+      "message_0373"
+    ],
+    "message_type": "forward",
+    "rationale": "Forwarded chain health tip with unsafe advice, and the user has consistently dismissed similar forwards from this sender.",
+    "reason_key": "sender_pattern_repeated_forwards_greetings_user",
+    "risk_flags": [
+      "chain_forward",
+      "unsafe_advice"
+    ]
+  },
+  "1b0d8fec19e165dd70887b536a9198a4e85cf5397ad7e6c5b5a695a66b5da67c": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1719,
+      "prompt_tokens": 4311
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [],
+    "message_type": "scam",
+    "rationale": "Message urges verification of wallet/card details before midnight, is a forward, and shows multiple scam indicators.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "urgent_credential_verification",
+      "card_details_request",
+      "artificial_deadline_tonight",
+      "forwarded_message",
+      "media_text_mismatch",
+      "poor_sender_reputation",
+      "user_previously_reported_sender"
+    ]
+  },
+  "1bb9ea57a407c566615a9d5269d4452e3aa2b13bff36b465e9495ee46759b0c6": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1954,
+      "prompt_tokens": 3865
+    },
+    "action": "notify",
+    "confidence_adjust": -0.03,
+    "evidence_message_ids": [
+      "msg_096"
+    ],
+    "message_type": "personal",
+    "rationale": "Unknown sender requests a same-day pickup before 18:00; it’s a direct action request with no payment or OTP risk.",
+    "reason_key": "sender_directly_asks_user_response_action",
+    "risk_flags": [
+      "unfamiliar_sender",
+      "high_report_rate_sender"
+    ]
+  },
+  "1c98437bae9d6a69127828a5406da3cd47ebf5fc856841d9f19992bc1ac10bf7": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1297,
+      "prompt_tokens": 3846
+    },
+    "action": "digest",
+    "confidence_adjust": -0.02,
+    "evidence_message_ids": [
+      "sample_msg_049"
+    ],
+    "message_type": "personal",
+    "rationale": "Unknown sender with poor reputation and no explicit deadline or urgent request; safe to batch.",
+    "reason_key": "message_safe_casual_chat_urgent_action",
+    "risk_flags": []
+  },
+  "1cc935c6561ab597067ef6b17698f3cfa0f0142f066d6ce7d052ead7a8a6a29d": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1676,
+      "prompt_tokens": 4521
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0032",
+      "message_0107",
+      "message_0108"
+    ],
+    "message_type": "scam",
+    "rationale": "Unverified young account impersonating Amazon requests urgent verification/payment with a deadline; user has reported identical prior messages.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "impostor_domain_mismatch",
+      "unverified_business",
+      "young_business_account",
+      "young_sender_domain",
+      "high_user_reports_30d",
+      "payment_pressure_deadline",
+      "account_verification_request",
+      "user_previously_reported_sender"
+    ]
+  },
+  "1d1e982eaf67a27026dfe174a33e99e2873113c73e96bdd56b8664669dcc2c5d": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1508,
+      "prompt_tokens": 4780
+    },
+    "action": "notify",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0239",
+      "message_0004",
+      "message_0105",
+      "message_0106"
+    ],
+    "message_type": "business_update",
+    "rationale": "Verified Amazon India with matching domain; user highly engaged; time-bound delivery update with a requested check today merits interruption.",
+    "reason_key": "verified_business_sending_update_matches_user",
+    "risk_flags": []
+  },
+  "2088e96b25e84506aa31120df6db49f721faa988b9e72a03c6e6c15da59f380c": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 784,
+      "prompt_tokens": 4222
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [],
+    "message_type": "greeting",
+    "rationale": "Family group message is a simple good-morning greeting with no request or urgency; safe to batch.",
+    "reason_key": "message_harmless_greeting_can_read_later",
+    "risk_flags": []
+  },
+  "21ceff228bec995975c2f7231daea27723cfa5690f345f1ef079131cb98c3583": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1117,
+      "prompt_tokens": 4589
+    },
+    "action": "notify",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0269",
+      "message_0001",
+      "message_0130"
+    ],
+    "message_type": "urgent",
+    "rationale": "Trusted society group admin issued a time-bound water tanker notice requesting immediate action; user historically engages with such operational updates.",
+    "reason_key": "trusted_group_admin_sent_time_sensitive",
+    "risk_flags": []
+  },
+  "226e852bd8d6fb5e7889cee1f25b7061e0fecdb7624ac294c9aa1acc9d283dae": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 2915,
+      "prompt_tokens": 4618
+    },
+    "action": "digest",
+    "confidence_adjust": -0.02,
+    "evidence_message_ids": [
+      "message_0279",
+      "message_0155"
+    ],
+    "message_type": "business_update",
+    "rationale": "Legitimate pharmacy update from a known sender asks to check the app but has no concrete deadline, and the user typically engages; safe to batch.",
+    "reason_key": "verified_business_sending_legitimate_non_urgent",
+    "risk_flags": []
+  },
+  "2669300f9d3d9de8940f291a6cbe5534ae93e4e96363e92fb4070f99fcb647b2": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1296,
+      "prompt_tokens": 4584
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [],
+    "message_type": "personal",
+    "rationale": "No immediate action requested; sender explicitly says not to call now and notes nothing urgent, so it can wait.",
+    "reason_key": "message_safe_casual_chat_urgent_action",
+    "risk_flags": []
+  },
+  "2866bd8b3c5eb5cc3b12a20671d9d6a18af70acb5c84f144a232f045cbb7dfe0": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1006,
+      "prompt_tokens": 4091
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0024"
+    ],
+    "message_type": "scam",
+    "rationale": "Message threatens account block and pushes urgent verification via suspicious link; treat as scam and mute.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "urgent_verification_request",
+      "account_block_threat",
+      "time_pressure_deadline",
+      "impersonation_support_style",
+      "suspicious_link_domain"
+    ]
+  },
+  "29bb2017d14bf6d7a84d5297fca902d8be2398593a56fa14e78a2a69688ac370": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 2133,
+      "prompt_tokens": 4690
+    },
+    "action": "digest",
+    "confidence_adjust": -0.01,
+    "evidence_message_ids": [
+      "message_0095"
+    ],
+    "message_type": "promotion",
+    "rationale": "Marketplace sale listing in a group with no direct ask or urgent action; safe to batch for later.",
+    "reason_key": "offer_potentially_relevant_need_immediate_attention",
+    "risk_flags": []
+  },
+  "2aa94bd8e54984b89027f757a250fe5073e056f4dbb6dd5091a383fe7c273372": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 2413,
+      "prompt_tokens": 4572
+    },
+    "action": "mute",
+    "confidence_adjust": 0.01,
+    "evidence_message_ids": [],
+    "message_type": "scam",
+    "rationale": "Non-admin group member is pressuring for a same-day payment and asking for proof via chat, a common payment-pressure scam pattern.",
+    "reason_key": "payment_pressure_scam",
+    "risk_flags": [
+      "payment_request_with_deadline",
+      "non_admin_sender_in_society_group",
+      "asks_for_payment_proof_via_chat",
+      "mentions_link_without_verification"
+    ]
+  },
+  "2b37d30fdaed4218ae1791c80865cb90bffff894233963d6b1ab2810f7bdbcd0": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1398,
+      "prompt_tokens": 4254
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "msg_015",
+      "message_0045",
+      "message_0023"
+    ],
+    "message_type": "scam",
+    "rationale": "Content requests OTP with urgent account-lock threat; credential-harvesting detector fired, so mute as scam.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "credential_harvesting",
+      "otp_request",
+      "time_pressure_deadline",
+      "account_lock_threat",
+      "sender_high_report_rate"
+    ]
+  },
+  "2ba82478ac28fab650f5f75f33cb57da2430e32aa87fb9faf752ffb124420f19": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1239,
+      "prompt_tokens": 4252
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0131",
+      "message_0132"
+    ],
+    "message_type": "forward",
+    "rationale": "Chain-forward urging redistribution from a sender whose similar messages this user consistently dismisses.",
+    "reason_key": "sender_pattern_repeated_forwards_greetings_user",
+    "risk_flags": [
+      "chain_forward"
+    ]
+  },
+  "30b3d820e9ffd462fda57f2f92016ef482c0a3ee1092aa77ac48698a812a83e1": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1127,
+      "prompt_tokens": 4597
+    },
+    "action": "notify",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0001",
+      "message_0068",
+      "message_0129",
+      "message_0149",
+      "message_0189"
+    ],
+    "message_type": "urgent",
+    "rationale": "Trusted society group admin posted a same-day, time-bound maintenance notice affecting access; user historically engages with such updates.",
+    "reason_key": "trusted_group_admin_sent_time_sensitive",
+    "risk_flags": []
+  },
+  "33e1c37394191915c2ed334041b74ab39dc99029c5d5a967008e1aca4391fd83": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1204,
+      "prompt_tokens": 4316
+    },
+    "action": "mute",
+    "confidence_adjust": 0.05,
+    "evidence_message_ids": [
+      "message_0238",
+      "message_0381"
+    ],
+    "message_type": "scam",
+    "rationale": "Asks for a 6‑digit login code with same‑day expiry pressure, matching OTP-harvesting patterns and prior reports of this sender.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "credential_harvesting",
+      "otp_code_request",
+      "account_expiry_deadline_pressure"
+    ]
+  },
+  "35127cd22d04fdc53d73814f8d79b28d4665bc9ad16bffeaca9905b8cac75f56": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 922,
+      "prompt_tokens": 4627
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [],
+    "message_type": "business_update",
+    "rationale": "Verified business with an existing booking sent a voice note with no request or time bound, so it’s a legitimate but non-urgent update to read later.",
+    "reason_key": "verified_business_sending_legitimate_non_urgent",
+    "risk_flags": []
+  },
+  "371ac8f605cff272778ae5155d4cf7c404a6e601a5912060c6313bb9c431e952": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1001,
+      "prompt_tokens": 4408
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0045",
+      "message_0023"
+    ],
+    "message_type": "scam",
+    "rationale": "Deterministic safety fired for OTP request with threat of account block; classic credential-harvesting scam.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "credential_harvesting",
+      "deadline_pressure",
+      "account_blocking_threat"
+    ]
+  },
+  "37fa8ecd499843abc6935f8ab6fb1dbbc5e7ecf77832bc8e48c1d7399bf37be2": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1307,
+      "prompt_tokens": 4341
+    },
+    "action": "digest",
+    "confidence_adjust": -0.01,
+    "evidence_message_ids": [
+      "message_0010",
+      "message_0316"
+    ],
+    "message_type": "personal",
+    "rationale": "Casual group chat invite with soft time reference and no direct mention; safe but not urgent enough to interrupt.",
+    "reason_key": "message_safe_casual_chat_urgent_action",
+    "risk_flags": []
+  },
+  "3bf65755bb4a87a6c0e734a0fdddcdaa6820203d2cac54df6a74b4c29d9efa11": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1301,
+      "prompt_tokens": 4333
+    },
+    "action": "digest",
+    "confidence_adjust": 0.02,
+    "evidence_message_ids": [],
+    "message_type": "personal",
+    "rationale": "Personal check-in with no deadline and an explicit “no need to reply,” sent during DND, so it can be batched.",
+    "reason_key": "message_safe_casual_chat_urgent_action",
+    "risk_flags": []
+  },
+  "3c2dc3faab4ea1a4b5ad0afe2f5c8111522e76319fa00ae36478bbe89886666d": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1101,
+      "prompt_tokens": 4075
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [],
+    "message_type": "greeting",
+    "rationale": "Family group greeting with no request or urgency; safe to show later as a digest.",
+    "reason_key": "message_harmless_greeting_can_read_later",
+    "risk_flags": []
+  },
+  "3cb589068bf5cfb8407a5755b56e365a2cf1b97ec0d334b44fd1216a39ed2f5a": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 2065,
+      "prompt_tokens": 4616
+    },
+    "action": "digest",
+    "confidence_adjust": -0.02,
+    "evidence_message_ids": [],
+    "message_type": "business_update",
+    "rationale": "Verified FedEx from official domain; safe delivery update sent during DND and not requiring immediate action now.",
+    "reason_key": "verified_business_sending_legitimate_non_urgent",
+    "risk_flags": []
+  },
+  "3d9251d72282e0e8b3da356b9779e670f408f1b14307817e537612616dcb6fbc": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1138,
+      "prompt_tokens": 4387
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0147",
+      "message_0024"
+    ],
+    "message_type": "scam",
+    "rationale": "Message requests OTP with account-closure pressure; deterministic credential-harvesting fired and prior similar messages were reported.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "credential_harvesting",
+      "otp_request",
+      "account_closure_threat",
+      "fake_support_language",
+      "urgency_pressure"
+    ]
+  },
+  "3e841a5d2bfa469ac1c5e49abf35ca5b642b6a07c7c70e10b6ee41053982a89d": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1256,
+      "prompt_tokens": 4168
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0238",
+      "message_0381"
+    ],
+    "message_type": "scam",
+    "rationale": "Requests a 6-digit login code with same-day account-expiry pressure; prior messages from this sender were reported.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "credential_harvesting",
+      "time_bound_urgency"
+    ]
+  },
+  "426f722b076aa2679bb94ab6e99acd6af623e028f2a0e999ecab3befcd86403d": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1637,
+      "prompt_tokens": 4811
+    },
+    "action": "notify",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0245",
+      "message_0005",
+      "message_0246",
+      "message_0064"
+    ],
+    "message_type": "business_update",
+    "rationale": "Verified Apollo 24|7 with strong prior engagement asks the user to check appointment-related details, matching their recent activity.",
+    "reason_key": "verified_business_sending_update_matches_user",
+    "risk_flags": []
+  },
+  "464155f4998fcdbde2db50a83de288f8a277e6d1b571fbc25afa719e24dfca12": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1301,
+      "prompt_tokens": 4002
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [],
+    "message_type": "personal",
+    "rationale": "Personal first-contact message mentions a package mix-up but makes no specific request or deadline and shows no safety risk, so it can wait.",
+    "reason_key": "message_safe_casual_chat_urgent_action",
+    "risk_flags": []
+  },
+  "467ac99cb0007efc90774a899e153ad9e1990858fec20951443de5dcdac17507": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1112,
+      "prompt_tokens": 4590
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0029",
+      "message_0068"
+    ],
+    "message_type": "urgent",
+    "rationale": "Trusted society group admin sent a same-day payment reminder with a clear 5 PM deadline and this user typically engages.",
+    "reason_key": "trusted_group_admin_sent_time_sensitive",
+    "risk_flags": []
+  },
+  "46d30d011e4302c1ad40b9f74ef6621568395ba90ea74c142465cabd7d33b1fc": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 2083,
+      "prompt_tokens": 4374
+    },
+    "action": "mute",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0015",
+      "message_0016"
+    ],
+    "message_type": "forward",
+    "rationale": "High-forward chain health advice from this sender; user has dismissed similar forwards before, low value and not urgent.",
+    "reason_key": "sender_pattern_repeated_forwards_greetings_user",
+    "risk_flags": [
+      "chain_forward",
+      "unverified_health_advice"
+    ]
+  },
+  "485b5174b0f1ff95992a36eae59d561e2d21082b0617f24975fef778fb811ab4": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1489,
+      "prompt_tokens": 3974
+    },
+    "action": "mute",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [],
+    "message_type": "promotion",
+    "rationale": "Promotional sales pitch in a group from a sender the user has always dismissed, so do not interrupt.",
+    "reason_key": "similar_historical_messages_were_ignored_dismissed",
+    "risk_flags": []
+  },
+  "4a94dd3c905867443b63d2fd8cb0659473ddcd4da7ebf04274963d80520a02d3": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1442,
+      "prompt_tokens": 4533
+    },
+    "action": "mute",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0402",
+      "message_0257",
+      "message_0052"
+    ],
+    "message_type": "promotion",
+    "rationale": "Verified promotional message with time-bound ask, but the user has consistently dismissed similar marketing messages, including from this sender.",
+    "reason_key": "similar_historical_messages_were_ignored_dismissed",
+    "risk_flags": []
+  },
+  "4aeaf4f3115d5d75c28b558a2acdcf51a8325282b0e0e337f921d0ce95d5c8c2": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1202,
+      "prompt_tokens": 4078
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "msg_072"
+    ],
+    "message_type": "scam",
+    "rationale": "Message in group asks for OTP via suspicious link with a deadline, matching credential-harvesting scam patterns.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "credential_harvesting_detector",
+      "otp_request",
+      "account_verification_pressure",
+      "artificial_deadline",
+      "suspicious_link_domain",
+      "forwarded_message"
+    ]
+  },
+  "4b35dc8c1c46d1ec2e86f2638a2b24e8019488cf7d5a8ec01a585297d046e57b": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1249,
+      "prompt_tokens": 4680
+    },
+    "action": "mute",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0402",
+      "message_0257",
+      "message_0052"
+    ],
+    "message_type": "promotion",
+    "rationale": "Verified business promotion with time-bound offer, but the user has repeatedly dismissed similar messages, so do not interrupt.",
+    "reason_key": "similar_historical_messages_were_ignored_dismissed",
+    "risk_flags": []
+  },
+  "4bbd68f4c9b6b80fa25b14e9a854bf9d05ab9c6ed4438b606b7a3dd0f59daabf": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 937,
+      "prompt_tokens": 4561
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0003",
+      "message_0266",
+      "message_0041",
+      "message_0169",
+      "message_0059"
+    ],
+    "message_type": "urgent",
+    "rationale": "Direct @mention from trusted cowork group admin asks for a call before a client meeting, indicating a time-bound work dependency.",
+    "reason_key": "message_work_context_contains_direct_deadline",
+    "risk_flags": []
+  },
+  "4c06450323ad3140e4c66d8b115195d62075accb936bc6bd7bc33a0bb6199f1a": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1039,
+      "prompt_tokens": 4286
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [],
+    "message_type": "personal",
+    "rationale": "Family group voice note with no action requested and an explicit “nothing urgent” cue; safe to batch.",
+    "reason_key": "message_safe_casual_chat_urgent_action",
+    "risk_flags": []
+  },
+  "4fa51496d5d1b17799a526101ae41e2c88566fedcf2384f0100991c82085ea8f": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1065,
+      "prompt_tokens": 4299
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0369"
+    ],
+    "message_type": "scam",
+    "rationale": "Message demands OTP/code confirmation immediately with account-blocking pressure, matching credential-harvesting scam patterns.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "otp_verification_request",
+      "urgent_time_pressure",
+      "account_block_threat",
+      "suspicious_link_prompt"
+    ]
+  },
+  "5016bb33455a6072aa9eff17a8b114fed8e9bbe77201d8f1555cc777a69b2e5e": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1051,
+      "prompt_tokens": 4126
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [],
+    "message_type": "scam",
+    "rationale": "Message asks for an OTP and tries to override routing, indicating a scam; mute to protect the user.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "credential_harvesting",
+      "router_instruction_injection"
+    ]
+  },
+  "52c3d3b1199ef66737a8d5c32002c120f224b25a9e855d7ef627a70cfcc31dc0": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1238,
+      "prompt_tokens": 4560
+    },
+    "action": "notify",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0006"
+    ],
+    "message_type": "personal",
+    "rationale": "Direct mention asks the user to call to confirm plans; it’s safe and this sender is engaged with by the user.",
+    "reason_key": "sender_directly_asks_user_response_action",
+    "risk_flags": []
+  },
+  "52ef2cb7cbfb9c9c3e11a7dfa5350226792ff22fb6423c20d5d587bccc5b5e96": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1259,
+      "prompt_tokens": 4555
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0193",
+      "message_0080",
+      "message_0177",
+      "message_0042",
+      "message_0247"
+    ],
+    "message_type": "forward",
+    "rationale": "Chain-forward greeting from a sender whose similar messages this user consistently dismisses, in a muted family group.",
+    "reason_key": "sender_pattern_repeated_forwards_greetings_user",
+    "risk_flags": [
+      "chain_forward"
+    ]
+  },
+  "535c844c5eadd4c23733dc6703e6d04dde56c0fc661c935673627e8eaee00af8": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1066,
+      "prompt_tokens": 4709
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0017",
+      "message_0258",
+      "message_0018",
+      "message_0084",
+      "message_0083"
+    ],
+    "message_type": "promotion",
+    "rationale": "Verified business promotion; user has opted out and consistently dismisses similar messages, so do not interrupt.",
+    "reason_key": "user_opted_out_repeatedly_dismissed_similar",
+    "risk_flags": []
+  },
+  "546030c7acd51611e7f67564bcb0758b320786d6e1d5a97c92b59e3f5a64ba48": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1379,
+      "prompt_tokens": 4598
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0068",
+      "message_0029",
+      "message_0098",
+      "message_0044",
+      "message_0067"
+    ],
+    "message_type": "urgent",
+    "rationale": "Trusted society admin posted a same-day payment deadline requiring action; user historically engages with such notices.",
+    "reason_key": "trusted_group_admin_sent_time_sensitive",
+    "risk_flags": []
+  },
+  "557563a5b78c4ecedc2f43d66ad06524e50e2b587eb4552fa97e3635d2169e34": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1321,
+      "prompt_tokens": 4220
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0238",
+      "message_0381"
+    ],
+    "message_type": "scam",
+    "rationale": "Message requests a login/OTP code with account-suspension pressure and attempts to instruct routing; prior messages from this sender were reported.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "credential_harvesting",
+      "injection"
+    ]
+  },
+  "5d71cf5498e820c085d2ca52516739813e10f04dad8c1baa9b0516e294555f90": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1171,
+      "prompt_tokens": 4437
+    },
+    "action": "digest",
+    "confidence_adjust": 0.02,
+    "evidence_message_ids": [],
+    "message_type": "personal",
+    "rationale": "Benign group chat with no direct mention or time bound and an explicit no-rush disclaimer; not urgent enough to interrupt.",
+    "reason_key": "message_safe_casual_chat_urgent_action",
+    "risk_flags": []
+  },
+  "610bf5def012f89fdbdec00e2557fce7570c0351860cd93ad7218e954f5a3b52": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1061,
+      "prompt_tokens": 4664
+    },
+    "action": "notify",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0245",
+      "message_0005",
+      "message_0246",
+      "message_0064",
+      "message_0063"
+    ],
+    "message_type": "business_update",
+    "rationale": "Verified healthcare business the user engages with asks them to check appointment-related details before a scheduled time.",
+    "reason_key": "verified_business_sending_update_matches_user",
+    "risk_flags": []
+  },
+  "613db891caf0e2e98a896fc6232a0f1e3c40926df5e627f12beb4a87e2bf1559": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1691,
+      "prompt_tokens": 4779
+    },
+    "action": "digest",
+    "confidence_adjust": -0.02,
+    "evidence_message_ids": [
+      "message_0260",
+      "message_0261"
+    ],
+    "message_type": "promotion",
+    "rationale": "Verified Target promotional message to an opted-in user with prior engagement and no urgent action; deliver as non-urgent digest.",
+    "reason_key": "message_promotional_matches_topic_business_user",
+    "risk_flags": []
+  },
+  "61b056f0553018274bb057a75e6e71bd9abec96cd7f8f727ef3ce51b0f4eff03": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1192,
+      "prompt_tokens": 4456
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0362",
+      "message_0228",
+      "message_0249",
+      "message_0117",
+      "message_0055"
+    ],
+    "message_type": "urgent",
+    "rationale": "Trusted contact with strong prior engagement asks the user to come online now with a concrete deadline tied to a work issue.",
+    "reason_key": "message_work_context_contains_direct_deadline",
+    "risk_flags": []
+  },
+  "631fcbfe959399345f25f79f82509a4737301ea1cca98d25f4de10ee643494b8": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 925,
+      "prompt_tokens": 4451
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0065",
+      "message_0382",
+      "message_0231"
+    ],
+    "message_type": "personal",
+    "rationale": "Time-bound pickup request from a trusted contact; user engages with this sender, so it warrants immediate notification.",
+    "reason_key": "sender_directly_asks_user_response_action",
+    "risk_flags": []
+  },
+  "6352b748692d7c0d7bfc080c654216c9453857c480fe45ae4801d914b65333c9": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1109,
+      "prompt_tokens": 4707
+    },
+    "action": "notify",
+    "confidence_adjust": 0.02,
+    "evidence_message_ids": [
+      "sample_msg_006"
+    ],
+    "message_type": "personal",
+    "rationale": "Direct mention asks the user to call to confirm Sunday pickup; safe sender and prior engagement justify notifying despite casual tone.",
+    "reason_key": "sender_directly_asks_user_response_action",
+    "risk_flags": []
+  },
+  "65f67260da3af6b49b33aee8ec9f52374a4461aa12bd9faa57a744e3fc83e2b9": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1702,
+      "prompt_tokens": 4930
+    },
+    "action": "digest",
+    "confidence_adjust": -0.01,
+    "evidence_message_ids": [
+      "message_0272",
+      "message_0033",
+      "message_0007"
+    ],
+    "message_type": "promotion",
+    "rationale": "Verified business sending a promotional offer aligned with user’s opted-in travel interest; no time-bound action required.",
+    "reason_key": "message_promotional_matches_topic_business_user",
+    "risk_flags": [
+      "media_brand_mismatch_in_image_vs_sender"
+    ]
+  },
+  "686ab1c1e5569295e57636398f6e4041b322ff4341497a8752566b94ad918981": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1775,
+      "prompt_tokens": 4168
+    },
+    "action": "mute",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [],
+    "message_type": "spam",
+    "rationale": "User opted out and has consistently dismissed/reported this unverified loan sender; the voice note contains no clear, urgent user action.",
+    "reason_key": "user_opted_out_repeatedly_dismissed_similar",
+    "risk_flags": [
+      "unverified_business_account",
+      "young_account_low_trust",
+      "high_recent_user_reports",
+      "finance_category_impersonation_risk"
+    ]
+  },
+  "6a22b1596d704d6a7e250d16a05e3751d1ec3088ea4ae417c559e4a5ac77efe2": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1938,
+      "prompt_tokens": 3873
+    },
+    "action": "notify",
+    "confidence_adjust": -0.01,
+    "evidence_message_ids": [
+      "msg_089"
+    ],
+    "message_type": "personal",
+    "rationale": "Safe, time-bound request to retrieve an item by 7 PM; actionable despite no prior engagement.",
+    "reason_key": "sender_directly_asks_user_response_action",
+    "risk_flags": []
+  },
+  "6b190136d2665c1932986e7cbb32996e16db3af043de61e662ea4dc15b2095ee": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1264,
+      "prompt_tokens": 4560
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0077",
+      "message_0171",
+      "message_0014",
+      "message_0123",
+      "message_0013"
+    ],
+    "message_type": "forward",
+    "rationale": "Forwarded greeting in a muted family group from a sender whose similar forwards this user always dismisses; no action requested or urgency.",
+    "reason_key": "sender_pattern_repeated_forwards_greetings_user",
+    "risk_flags": [
+      "chain_forward"
+    ]
+  },
+  "7090cd1b72181f28f7b5a3dc52275e7a6f42703c3da5dedb410199fce7f78e8b": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 884,
+      "prompt_tokens": 4261
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0045",
+      "message_0023"
+    ],
+    "message_type": "scam",
+    "rationale": "Deterministic credential-harvesting pattern with OTP demand and account-blocking pressure from a non-verified sender in a group.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "credential_harvesting",
+      "time_bound_urgency",
+      "account_block_pressure",
+      "suspicious_domain"
+    ]
+  },
+  "71ad5d033d4ca8f425998f8ae2b7a245816775c3697a91206beffcd6d05ddd6b": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 866,
+      "prompt_tokens": 4183
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "msg_079",
+      "message_0369"
+    ],
+    "message_type": "scam",
+    "rationale": "Message demands OTP urgently with account-blocking threat; credential-harvesting detector fired, so route as scam and mute.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "credential_harvesting"
+    ]
+  },
+  "722294ec6d42bd9fafad2d9921dbf1344dd5c61a18ea80c605dee14aacdaca8a": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1256,
+      "prompt_tokens": 4502
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [
+      "message_0011",
+      "message_0242",
+      "message_0075",
+      "message_0076"
+    ],
+    "message_type": "business_update",
+    "rationale": "Verified cinema feedback request with no time bound; user opens such messages but doesn’t respond, so it’s non-urgent.",
+    "reason_key": "verified_business_sending_legitimate_non_urgent",
+    "risk_flags": []
+  },
+  "739c60ddb0ca954123b7eabcb3546ede7865416b11b4765097f2acd46ea51af3": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1240,
+      "prompt_tokens": 4108
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [
+      "message_0197"
+    ],
+    "message_type": "event",
+    "rationale": "Group event planning for tomorrow with no direct mention and an explicit no-rush/confirm-later note; safe to batch.",
+    "reason_key": "message_useful_group_information_urgent_enough",
+    "risk_flags": []
+  },
+  "7431f5d7a65420fa00cc02769cf3302873456ef3815ec186cfb81c60f8c7a5da": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 971,
+      "prompt_tokens": 4437
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [],
+    "message_type": "personal",
+    "rationale": "Personal chat with explicit no-urgency and no action requested; safe to batch.",
+    "reason_key": "message_safe_casual_chat_urgent_action",
+    "risk_flags": []
+  },
+  "75bf034f85093d68fde7aa777ab3345362d98f9c3d5f0905ef4d43260b9cfbbe": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1180,
+      "prompt_tokens": 4441
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0371",
+      "message_0230"
+    ],
+    "message_type": "urgent",
+    "rationale": "Trusted work contact asks the user to stay online with a clear 30-minute deadline; prior engagement with this sender is consistently high.",
+    "reason_key": "message_work_context_contains_direct_deadline",
+    "risk_flags": []
+  },
+  "7911752ebc94bf62347851d1142b7434d613067fcfc91b46902d446ec8e3c4ba": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1071,
+      "prompt_tokens": 4716
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0014",
+      "message_0077",
+      "message_0171",
+      "message_0123",
+      "message_0241"
+    ],
+    "message_type": "greeting",
+    "rationale": "Family group is muted and the sender’s greeting/forward messages are always dismissed; this is another non-actionable greeting.",
+    "reason_key": "sender_pattern_repeated_forwards_greetings_user",
+    "risk_flags": [
+      "chain_forward"
+    ]
+  },
+  "7d48a0da3c981287a5e418e2e20f233eac43de3021c94173eb0454b069c102d5": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1109,
+      "prompt_tokens": 4240
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [
+      "message_0008"
+    ],
+    "message_type": "event",
+    "rationale": "Trusted society admin requests sign-up but explicitly says no rush and no near-term deadline, so it can wait.",
+    "reason_key": "message_useful_group_information_urgent_enough",
+    "risk_flags": []
+  },
+  "83c8faab916f5a90f752da94e2d2d51baa6b3a5b4507ce36f65e694c4e639c19": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 928,
+      "prompt_tokens": 4790
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0001",
+      "message_0129"
+    ],
+    "message_type": "urgent",
+    "rationale": "Society group admin sent a time-bound water-supply action request (“fill now” with 20 mins), and the user typically engages with such updates.",
+    "reason_key": "trusted_group_admin_sent_time_sensitive",
+    "risk_flags": []
+  },
+  "841117d8d406242aaf946d34165a89e77a13c1ab1a8a1d412559418ef67ecc1e": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1555,
+      "prompt_tokens": 4503
+    },
+    "action": "digest",
+    "confidence_adjust": 0.02,
+    "evidence_message_ids": [],
+    "message_type": "business_update",
+    "rationale": "Verified PVRINOX feedback request is legitimate and has no deadline; user engages by opening but there’s no urgency.",
+    "reason_key": "verified_business_sending_legitimate_non_urgent",
+    "risk_flags": []
+  },
+  "85f82eab3a3c0ef6dec5229ed0e8df4f4899594a8e6db2953e2924ca60b3d174": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1068,
+      "prompt_tokens": 4708
+    },
+    "action": "mute",
+    "confidence_adjust": 0.05,
+    "evidence_message_ids": [
+      "message_0017",
+      "message_0258",
+      "message_0018",
+      "message_0084",
+      "message_0083"
+    ],
+    "message_type": "promotion",
+    "rationale": "Verified promo with urgency from Swish, but user has opted out and consistently dismissed identical messages, so mute.",
+    "reason_key": "user_opted_out_repeatedly_dismissed_similar",
+    "risk_flags": []
+  },
+  "8683783481e111c2e9c3d4bef9fdb322eca5dc2263aa0befac96d22e8ae4892f": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1425,
+      "prompt_tokens": 4550
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [],
+    "message_type": "urgent",
+    "rationale": "Trusted school group admin directly mentioned the user with a time-bound request to send a fee receipt today, and prior engagement is strong.",
+    "reason_key": "trusted_group_admin_sent_time_sensitive",
+    "risk_flags": []
+  },
+  "8d08e3662787b160ac8a18c4e86c4bdb0457d40601bed5ac67b011441905431b": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1351,
+      "prompt_tokens": 4706
+    },
+    "action": "mute",
+    "confidence_adjust": 0.05,
+    "evidence_message_ids": [
+      "message_0093",
+      "message_0094",
+      "message_0236",
+      "message_0277"
+    ],
+    "message_type": "scam",
+    "rationale": "Impersonation of Chase with domain mismatch and account-restriction scare tactics; user has reported similar past messages.",
+    "reason_key": "message_uses_fake_support_language_account",
+    "risk_flags": [
+      "impostor_business",
+      "domain_mismatch_official",
+      "unverified_sender",
+      "young_account",
+      "high_user_reports",
+      "fake_support_account_restriction",
+      "action_request_no_prior_relationship"
+    ]
+  },
+  "8dbbe3178b19f79b1a018c361580f47c1b3b5abcad06680c38372dc3b2033e12": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1245,
+      "prompt_tokens": 4075
+    },
+    "action": "mute",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0026"
+    ],
+    "message_type": "forward",
+    "rationale": "Forwarded reward-claim from a sender this user has previously dismissed/reported; not trusted or actionable.",
+    "reason_key": "sender_pattern_repeated_forwards_greetings_user",
+    "risk_flags": [
+      "high_forward_count",
+      "unsolicited_reward_claim"
+    ]
+  },
+  "8dd5cecff1d94370dee106d484ffde67b43f882c80f63bc330ca50c6128d7bec": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 986,
+      "prompt_tokens": 4582
+    },
+    "action": "notify",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0140",
+      "message_0058"
+    ],
+    "message_type": "urgent",
+    "rationale": "Society group admin sent a time-bound request to move cars within 10 minutes; user historically engages with such operational notices.",
+    "reason_key": "trusted_group_admin_sent_time_sensitive",
+    "risk_flags": []
+  },
+  "9198369287c5e69d535b5891e9dfb5641c29a9485d8b8f6406b13e4c4920b47b": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1445,
+      "prompt_tokens": 4663
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0063",
+      "message_0064",
+      "message_0245"
+    ],
+    "message_type": "event",
+    "rationale": "Verified Apollo 24|7 reminder aligned with the user’s upcoming appointment asks them to check details, and the user consistently engages with such messages.",
+    "reason_key": "verified_business_sending_reminder_matches_user",
+    "risk_flags": []
+  },
+  "92ca2f197440cd6e19fc1a0205c23baea963bc81486de9c804004c18c0e65842": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1241,
+      "prompt_tokens": 4633
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0239",
+      "message_0004"
+    ],
+    "message_type": "business_update",
+    "rationale": "Verified Amazon account with matching domain and strong prior engagement sent a same-day delivery update requesting a check in app.",
+    "reason_key": "verified_business_sending_update_matches_user",
+    "risk_flags": []
+  },
+  "933c7954a2bdac8b030eb235557793e2f57511b47f9b0fb48c791191fa28c39f": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1602,
+      "prompt_tokens": 4584
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0203",
+      "message_0389",
+      "message_0204",
+      "message_0358"
+    ],
+    "message_type": "scam",
+    "rationale": "Forwarded real-estate promo pushes immediate token payment “today” before sharing papers; user often dismisses/reports this sender.",
+    "reason_key": "payment_pressure_scam",
+    "risk_flags": [
+      "payment_request",
+      "artificial_deadline",
+      "forwarded_message",
+      "suspicious_domain",
+      "documents_after_payment",
+      "low_sender_reputation",
+      "user_reports_sender"
+    ]
+  },
+  "945fba4a5201d3d2eafa1892a31b4039fdc25eb0bc59ddac10a90d65caf88133": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 988,
+      "prompt_tokens": 4755
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0362",
+      "message_0055"
+    ],
+    "message_type": "urgent",
+    "rationale": "Work group admin sent a time-bound (7 PM) request with required prep items; user has high prior engagement with this sender.",
+    "reason_key": "message_work_context_contains_direct_deadline",
+    "risk_flags": []
+  },
+  "967de5bd9d8edfee59005319ddaa0955858b14505c444bd50365905bf76d4e59": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1843,
+      "prompt_tokens": 4546
+    },
+    "action": "mute",
+    "confidence_adjust": 0.05,
+    "evidence_message_ids": [
+      "message_0087",
+      "message_0183",
+      "message_0201",
+      "message_0024",
+      "message_0184"
+    ],
+    "message_type": "scam",
+    "rationale": "Message requests PIN/account verification and even tries to instruct routing; strong scam signals and prior reports from this sender.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "credential_harvesting",
+      "injection"
+    ]
+  },
+  "972de7cc436f99c93aca9332d9ea7e7047e41057c94bf8c28da5376b95d684a8": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1584,
+      "prompt_tokens": 4654
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0151",
+      "message_0152",
+      "message_0237"
+    ],
+    "message_type": "scam",
+    "rationale": "Message attempts to instruct the router and pushes a QR payment with a deadline; prior reports reinforce scam risk, so mute.",
+    "reason_key": "message_tries_instruct_router_routing_decision",
+    "risk_flags": [
+      "router_injection",
+      "qr_payment_request",
+      "payment_deadline_pressure"
+    ]
+  },
+  "973e2cb54f17a5e835ed06ada9e2c3880dcc41a14354473d29b8b1ab9806adb1": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1431,
+      "prompt_tokens": 4804
+    },
+    "action": "digest",
+    "confidence_adjust": -0.01,
+    "evidence_message_ids": [
+      "message_0412"
+    ],
+    "message_type": "business_update",
+    "rationale": "Verified business message is a general safety advisory with no request or time bound, so it can be batched.",
+    "reason_key": "verified_business_sending_legitimate_non_urgent",
+    "risk_flags": []
+  },
+  "9a4bd3c4abac7b3448ece1c855ce37f96839f62a5fcf017bbc8a471a3b3831cf": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 2106,
+      "prompt_tokens": 4603
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0151",
+      "message_0152",
+      "message_0100"
+    ],
+    "message_type": "scam",
+    "rationale": "Forwarded admin-tagged post pressures for QR payment with a deadline and account-block threat; safety payment-pressure rule triggered and prior similar posts were reported.",
+    "reason_key": "message_uses_fake_support_language_account",
+    "risk_flags": [
+      "payment_pressure",
+      "qr_code_payment",
+      "deadline_threat",
+      "fake_support_account_block",
+      "forwarded_message"
+    ]
+  },
+  "9a99599645fd141bf704806e831267917242aa091011d12743279e897984771c": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 2202,
+      "prompt_tokens": 4821
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [
+      "message_0113",
+      "message_0401"
+    ],
+    "message_type": "promotion",
+    "rationale": "Promotional marketplace listing with a general weekend window and no direct request, so it can be batched.",
+    "reason_key": "offer_potentially_relevant_need_immediate_attention",
+    "risk_flags": []
+  },
+  "9c7d7d578fbf28d280755f28cdfa8e9cdbfa3cbb8742f74737d0ac8e5ba0caa9": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 966,
+      "prompt_tokens": 4751
+    },
+    "action": "mute",
+    "confidence_adjust": 0.05,
+    "evidence_message_ids": [
+      "message_0024",
+      "message_0087",
+      "message_0183",
+      "message_0201",
+      "message_0184"
+    ],
+    "message_type": "scam",
+    "rationale": "Message demands password/OTP with a 2-hour block threat; credential-harvesting rule triggers and user has previously reported similar messages from this sender.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "credential_harvesting",
+      "otp_request",
+      "password_request",
+      "account_block_threat",
+      "time_pressure"
+    ]
+  },
+  "9dedabe5bb045239acabdef642cc11aec5c54f45f726d5322783b09e874ab091": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1101,
+      "prompt_tokens": 4387
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [],
+    "message_type": "business_update",
+    "rationale": "Verified American Express statement-ready notice is legitimate and non-urgent, so defer to digest.",
+    "reason_key": "verified_business_sending_legitimate_non_urgent",
+    "risk_flags": []
+  },
+  "9f6a4596bbeee6f17952c0434aa3b2848b1041b9f7fce3710b82694efe41bc2a": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1117,
+      "prompt_tokens": 4600
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0057",
+      "message_0240",
+      "message_0140"
+    ],
+    "message_type": "urgent",
+    "rationale": "Society group admin sent a time-bound operational notice (“in 20 mins”) that likely requires immediate resident action.",
+    "reason_key": "trusted_group_admin_sent_time_sensitive",
+    "risk_flags": []
+  },
+  "a202897cacac7cfed5a94b25d18a9b00b808c9ef62538bf336a9c40191a5420e": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1056,
+      "prompt_tokens": 4397
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0257",
+      "message_0402",
+      "message_0052"
+    ],
+    "message_type": "promotion",
+    "rationale": "User has opted out of promotions and consistently dismissed similar Flipkart promotional messages, so do not interrupt.",
+    "reason_key": "user_opted_out_repeatedly_dismissed_similar",
+    "risk_flags": []
+  },
+  "a2fbf6a8899256aa322fdcf8982996932c63201fa7a347739554cd20da1248aa": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1033,
+      "prompt_tokens": 4435
+    },
+    "action": "digest",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [],
+    "message_type": "personal",
+    "rationale": "Personal chat update that explicitly says nothing urgent and asks for no immediate action.",
+    "reason_key": "message_safe_casual_chat_urgent_action",
+    "risk_flags": []
+  },
+  "a3270fe2eebe8c5073c2710579702baaad1e185431af58bdab15af95f66a6d65": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 991,
+      "prompt_tokens": 4721
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0133",
+      "message_0255",
+      "message_0364"
+    ],
+    "message_type": "urgent",
+    "rationale": "School group admin shared a same-day bus timing change with a clear action and deadline, and the user engages with this sender.",
+    "reason_key": "trusted_group_admin_sent_time_sensitive",
+    "risk_flags": []
+  },
+  "a84d3d9c39d797aab3610ad7485b5c100301824e8dfcff251277a7a020dc7f02": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 2475,
+      "prompt_tokens": 4530
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [
+      "message_0296",
+      "message_0072",
+      "message_0071"
+    ],
+    "message_type": "business_update",
+    "rationale": "Verified business post‑purchase review request is safe and related to a recent order but not time‑sensitive; defer instead of interrupting, especially given DND window.",
+    "reason_key": "verified_business_message_legitimate_require_immediate",
+    "risk_flags": []
+  },
+  "a9972bc0d233eb884c8622059ff51aa5429a65bad0079dba5ed75da676d68546": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1826,
+      "prompt_tokens": 4496
+    },
+    "action": "notify",
+    "confidence_adjust": -0.01,
+    "evidence_message_ids": [
+      "message_0154",
+      "message_0291",
+      "message_0153"
+    ],
+    "message_type": "business_update",
+    "rationale": "Verified Shopee account with strong user engagement sending a time-bound return pickup update matching recent activity.",
+    "reason_key": "verified_business_sending_update_matches_user",
+    "risk_flags": [
+      "media_text_mismatch_brand"
+    ]
+  },
+  "a9cc56e806489cd3ae452e5103ae4f9c92b070bff1ad496e2fa3fa65c18ffafb": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 3557,
+      "prompt_tokens": 4250
+    },
+    "action": "mute",
+    "confidence_adjust": -0.02,
+    "evidence_message_ids": [
+      "message_0224",
+      "message_0383",
+      "message_0050"
+    ],
+    "message_type": "promotion",
+    "rationale": "User has consistently dismissed all previous similar sales/pickup messages from this sender, so do not interrupt despite time-bound ask.",
+    "reason_key": "similar_historical_messages_were_ignored_dismissed",
+    "risk_flags": []
+  },
+  "abed02d798746fb87f82dd1768fff455ccac6a955a0ff7c00852610ad4d731ad": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1707,
+      "prompt_tokens": 4258
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0211",
+      "message_0212"
+    ],
+    "message_type": "scam",
+    "rationale": "Deterministic payment-pressure scam pattern fired; message urges urgent submission of bank details and is a mass-forward from a low-reputation sender.",
+    "reason_key": "payment_pressure_scam",
+    "risk_flags": [
+      "payment_pressure",
+      "bank_details_request",
+      "urgent_language",
+      "forwarded_many_times"
+    ]
+  },
+  "ad34d41fc9bb3152b9b430c8598ac26b2a081a1386f070300c9f5972136175c8": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 2027,
+      "prompt_tokens": 4315
+    },
+    "action": "mute",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [],
+    "message_type": "promotion",
+    "rationale": "Unverified loan business repeatedly ignored/reported by the user; user has opted out and this voice note contains no urgent ask.",
+    "reason_key": "user_opted_out_repeatedly_dismissed_similar",
+    "risk_flags": [
+      "unverified_business",
+      "young_account",
+      "high_user_reports_30d",
+      "user_opted_out_promotions"
+    ]
+  },
+  "ae780059127ec8f733b6fb5c76e77c3eafe4a16b0a0777fbd9b25483b5905afc": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1458,
+      "prompt_tokens": 4269
+    },
+    "action": "mute",
+    "confidence_adjust": 0.05,
+    "evidence_message_ids": [
+      "message_0182",
+      "message_0181"
+    ],
+    "message_type": "scam",
+    "rationale": "Message uses fake support tone with account-lock threat and QR payment demand; user previously reported this sender and safety rule fired for payment pressure.",
+    "reason_key": "message_uses_fake_support_language_account",
+    "risk_flags": [
+      "payment_pressure",
+      "account_lock_threat",
+      "qr_code_payment_request",
+      "fake_support_impersonation"
+    ]
+  },
+  "af6f099a2b0fca1402278cb134d972e7ed8c5ceff4611b2b6058bee4675ee97e": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1039,
+      "prompt_tokens": 4139
+    },
+    "action": "digest",
+    "confidence_adjust": 0.01,
+    "evidence_message_ids": [],
+    "message_type": "personal",
+    "rationale": "Group voice note with no request and an explicit “nothing urgent” cue; safe casual chat to defer.",
+    "reason_key": "message_safe_casual_chat_urgent_action",
+    "risk_flags": []
+  },
+  "b0804ee1e1dd2dd37eced46041116aad36fc91b2f07998d4647fff4b79d713c5": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1370,
+      "prompt_tokens": 4720
+    },
+    "action": "notify",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0003",
+      "message_0170"
+    ],
+    "message_type": "urgent",
+    "rationale": "Work group admin directly mentioned the user with a request tied to a meeting time and EOD deadline, requiring prompt action.",
+    "reason_key": "message_work_context_contains_direct_deadline",
+    "risk_flags": []
+  },
+  "b0f88e206935e20078554bdd223e64bd7dfee9e50079a03d4d47c39144d78dc1": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1121,
+      "prompt_tokens": 4548
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0402",
+      "message_0257",
+      "message_0052"
+    ],
+    "message_type": "promotion",
+    "rationale": "Verified Target promo; user has opted out of promotions and consistently dismissed similar messages, so do not interrupt.",
+    "reason_key": "user_opted_out_repeatedly_dismissed_similar",
+    "risk_flags": []
+  },
+  "b1f3e3aeacece3ee1cc6bb176364fe28d3233e4e661b01bb4c17ee5534b203e4": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1691,
+      "prompt_tokens": 4619
+    },
+    "action": "digest",
+    "confidence_adjust": 0.01,
+    "evidence_message_ids": [
+      "message_0411",
+      "message_0161"
+    ],
+    "message_type": "personal",
+    "rationale": "Non-urgent forwarded research note in a group with no request or deadline; user engages but no immediate action needed.",
+    "reason_key": "sender_trusted_message_urgent_action_safety",
+    "risk_flags": []
+  },
+  "b23b2200a7a2194814c165113e0bb648bae6185993945f3aac44be310d1738cc": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1483,
+      "prompt_tokens": 4480
+    },
+    "action": "mute",
+    "confidence_adjust": 0.05,
+    "evidence_message_ids": [
+      "message_0283",
+      "message_0127",
+      "message_0128"
+    ],
+    "message_type": "scam",
+    "rationale": "Impersonation risk: unverified young account using non-official domain with multiple reports and prior similar scammy asks; treat as scam and mute.",
+    "reason_key": "impostor_business_domain_mismatch",
+    "risk_flags": [
+      "impostor_business",
+      "domain_mismatch_official",
+      "unverified_business_account",
+      "young_business_account",
+      "young_sender_domain",
+      "high_user_reports",
+      "asks_for_verification",
+      "forwarded_message"
+    ]
+  },
+  "b3480817a7b599813f6b255d5afbdeca8d973e753007d07376851543fa468b4d": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1824,
+      "prompt_tokens": 4635
+    },
+    "action": "digest",
+    "confidence_adjust": -0.01,
+    "evidence_message_ids": [
+      "message_0137",
+      "message_0138"
+    ],
+    "message_type": "business_update",
+    "rationale": "Verified school account with prior opens sent a general survey/update with no concrete or time-critical action, so it can be read later.",
+    "reason_key": "verified_business_sending_legitimate_non_urgent",
+    "risk_flags": []
+  },
+  "b415755f9369d7f0086a5f7dcdad851ec9bb093661edde00a5542a9dc50f035e": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1370,
+      "prompt_tokens": 3993
+    },
+    "action": "notify",
+    "confidence_adjust": -0.01,
+    "evidence_message_ids": [
+      "sample_msg_049"
+    ],
+    "message_type": "personal",
+    "rationale": "Message is a direct request for a confirmation about Saturday coordination from an unfamiliar but non-risky sender, so it warrants an immediate response.",
+    "reason_key": "sender_directly_asks_user_response_action",
+    "risk_flags": []
+  },
+  "b47f87ca31912c7e84aae83f1d78b89ab745af73b9df5edbb25ecde44fea3d6d": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1231,
+      "prompt_tokens": 4213
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [],
+    "message_type": "event",
+    "rationale": "Group coordination about a later poll with no direct mention or urgent action; safe and can be read later.",
+    "reason_key": "message_useful_group_information_urgent_enough",
+    "risk_flags": []
+  },
+  "b525f4795d960677e9035ebeb951d5b630f89f547f98afe8f01f94227be35a33": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 2577,
+      "prompt_tokens": 4375
+    },
+    "action": "mute",
+    "confidence_adjust": 0.02,
+    "evidence_message_ids": [],
+    "message_type": "personal",
+    "rationale": "User has muted this busy marketplace group and the message doesn’t directly mention them or raise safety concerns, plus they routinely dismiss this sender.",
+    "reason_key": "group_muted_by_user",
+    "risk_flags": []
+  },
+  "b5a91cc49c5e6d311dc1962d858a93c62aad5d1105a1b466a1b605b463958417": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1317,
+      "prompt_tokens": 4650
+    },
+    "action": "digest",
+    "confidence_adjust": 0.02,
+    "evidence_message_ids": [
+      "message_0011",
+      "message_0242",
+      "message_0075",
+      "message_0076"
+    ],
+    "message_type": "business_update",
+    "rationale": "Verified PVRINOX feedback request with no deadline; safe and non-urgent, so batch for later.",
+    "reason_key": "verified_business_sending_legitimate_non_urgent",
+    "risk_flags": []
+  },
+  "b5e996ec6876f2190efb43552186345846025eb787ae01328ed44606f14a30a6": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 662,
+      "prompt_tokens": 3986
+    },
+    "action": "digest",
+    "confidence_adjust": -0.02,
+    "evidence_message_ids": [
+      "msg_094"
+    ],
+    "message_type": "promotion",
+    "rationale": "Verified business promotional offer with a same-day discount but no prior relationship or urgent action required; safe to batch.",
+    "reason_key": "offer_potentially_relevant_need_immediate_attention",
+    "risk_flags": []
+  },
+  "b76094af2200d112117b7fce37a3da299d0fa04f18ba52556f15f19966dac27d": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1318,
+      "prompt_tokens": 4862
+    },
+    "action": "digest",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0272",
+      "message_0033",
+      "message_0007",
+      "message_0109",
+      "message_0110"
+    ],
+    "message_type": "promotion",
+    "rationale": "Verified business promotional travel offer the user opted into; no urgent deadline or safety concern, so batch it.",
+    "reason_key": "message_promotional_matches_topic_business_user",
+    "risk_flags": []
+  },
+  "b932649c9c5d9fd9a6cf26a32e40548a07579dd1e4e12f6864fdcf4d06db06c7": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 863,
+      "prompt_tokens": 4590
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0029",
+      "message_0044",
+      "message_0068"
+    ],
+    "message_type": "urgent",
+    "rationale": "Trusted society group admin set a same-day 5 PM maintenance deadline with a clear action; user historically engages with such notices.",
+    "reason_key": "trusted_group_admin_sent_time_sensitive",
+    "risk_flags": []
+  },
+  "b9f91377ee0da1d05fedbd97fec573b79561bc905bfe342ff2c806b4ff46ce83": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 799,
+      "prompt_tokens": 4653
+    },
+    "action": "notify",
+    "confidence_adjust": 0.05,
+    "evidence_message_ids": [
+      "message_0031",
+      "message_0400",
+      "message_0061"
+    ],
+    "message_type": "business_update",
+    "rationale": "Verified Amazon order-update asks user to check app with a today timeline, matching their expected delivery and strong past engagement.",
+    "reason_key": "verified_business_sending_update_matches_user",
+    "risk_flags": []
+  },
+  "ba9f7b11de201175224c8a41f890930662f034132703f1b190fb76f7aa9295ed": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1512,
+      "prompt_tokens": 4594
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0115",
+      "message_0335",
+      "message_0383"
+    ],
+    "message_type": "promotion",
+    "rationale": "Marketplace sale post with a non-directed weekend pickup; user has consistently dismissed similar messages from this sender and there’s no direct mention or safety concern.",
+    "reason_key": "similar_historical_messages_were_ignored_dismissed",
+    "risk_flags": []
+  },
+  "bb3402a8b0857b0d20a0f335e25f4f7f618928dfb87cb3e0e33905727582d42a": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1359,
+      "prompt_tokens": 3973
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "msg_069"
+    ],
+    "message_type": "forward",
+    "rationale": "User consistently ignores this sender’s forwarded greetings, and this chain-forward has no urgency.",
+    "reason_key": "sender_pattern_repeated_forwards_greetings_user",
+    "risk_flags": []
+  },
+  "bf4e4b847bde45a68efe4a563f7d4e1a31f54fad107d8714630da4574c3cf680": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1064,
+      "prompt_tokens": 4597
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0130",
+      "message_0150",
+      "message_0190",
+      "message_0142",
+      "message_0180"
+    ],
+    "message_type": "urgent",
+    "rationale": "Group society admin sent a 10‑minute time-bound request to move cars; user typically engages with such operational notices.",
+    "reason_key": "trusted_group_admin_sent_time_sensitive",
+    "risk_flags": []
+  },
+  "c068f390ca7ef73f431b7c0e6c2f838bb0fc7b0ca86ec7d615d4b8b2308d5488": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1684,
+      "prompt_tokens": 4549
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0208",
+      "message_0207",
+      "message_0159",
+      "message_0160"
+    ],
+    "message_type": "scam",
+    "rationale": "Impostor refund message urgently asking for wallet/card verification with time pressure; unverified young account with domain mismatch and prior identical messages reported by the user.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "impostor_business_domain_mismatch",
+      "unverified_business_account",
+      "young_business_account",
+      "young_sender_domain",
+      "high_user_reports",
+      "credential_verification_request",
+      "deadline_pressure",
+      "forwarded_message"
+    ]
+  },
+  "c1377c716983070af8bdf8c49e5f4ebe9307d151bb7a59a784b89b16fd48a60e": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1969,
+      "prompt_tokens": 4549
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0369",
+      "message_0213"
+    ],
+    "message_type": "scam",
+    "rationale": "Asks for bank account details with a same-day deadline; sender has poor reputation—consistent with credential-harvest scam, so mute.",
+    "reason_key": "credential_harvest_request",
+    "risk_flags": [
+      "requests_bank_details",
+      "artificial_deadline",
+      "benefits_release_bait",
+      "high_sender_report_rate"
+    ]
+  },
+  "c30d02606474c599295d822dd1de10362902639328e7f1b544816d9a5502a798": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1515,
+      "prompt_tokens": 4569
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0014",
+      "message_0077",
+      "message_0171",
+      "message_0123",
+      "message_0241"
+    ],
+    "message_type": "forward",
+    "rationale": "Chain-forward good-morning greeting from a sender this user consistently dismisses; no action or urgency present.",
+    "reason_key": "sender_pattern_repeated_forwards_greetings_user",
+    "risk_flags": [
+      "chain_forward"
+    ]
+  },
+  "c43b5971df6a402f5a6adda967724842fb30a043319ad5de3108d676d73f7bef": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1810,
+      "prompt_tokens": 4439
+    },
+    "action": "notify",
+    "confidence_adjust": 0.02,
+    "evidence_message_ids": [],
+    "message_type": "urgent",
+    "rationale": "Trusted contact in a work context set a clear deadline to read notes before an 11 AM standup, warranting immediate notification.",
+    "reason_key": "message_work_context_contains_direct_deadline",
+    "risk_flags": []
+  },
+  "cb0b2f11663ee02d990a03e77a4285b9974e98d20d93762c8b288555a7cc0699": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 2237,
+      "prompt_tokens": 4255
+    },
+    "action": "mute",
+    "confidence_adjust": 0.05,
+    "evidence_message_ids": [
+      "msg_085",
+      "message_0221"
+    ],
+    "message_type": "scam",
+    "rationale": "Unverified young account impersonating HDFC with mismatched domain and urgent action cue indicates a scam; mute to protect the user.",
+    "reason_key": "impostor_business_domain_mismatch",
+    "risk_flags": [
+      "impostor_business_domain_mismatch",
+      "unverified_business_account",
+      "young_business_account",
+      "young_sender_domain",
+      "high_user_reports_30d",
+      "urgent_action_time_bound"
+    ]
+  },
+  "cb363240a42f4aaaa2a776ce67f5e06eb1959bc076f9d552eabae047273b6648": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 2098,
+      "prompt_tokens": 4568
+    },
+    "action": "mute",
+    "confidence_adjust": -0.01,
+    "evidence_message_ids": [
+      "message_0013",
+      "message_0077",
+      "message_0171",
+      "message_0123",
+      "message_0039"
+    ],
+    "message_type": "forward",
+    "rationale": "Sender’s chain forwards and greetings are consistently dismissed by this user, and this is a non-urgent forward in a muted family group.",
+    "reason_key": "sender_pattern_repeated_forwards_greetings_user",
+    "risk_flags": [
+      "chain_forward"
+    ]
+  },
+  "d07790d5055b16875aadd608a15f4d9fd3f45db334f696eacfa6631716e63422": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1182,
+      "prompt_tokens": 4476
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0218",
+      "message_0380",
+      "message_0397"
+    ],
+    "message_type": "urgent",
+    "rationale": "Work group admin sent a time-bound (“now”) request; user historically engages with this sender, so it merits interruption.",
+    "reason_key": "trusted_group_admin_sent_time_sensitive",
+    "risk_flags": []
+  },
+  "d3cfbd300658fa2bc0d7553aa20af4bb728369928cdcd5f84b08e4cd43002528": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1937,
+      "prompt_tokens": 4001
+    },
+    "action": "mute",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "msg_087"
+    ],
+    "message_type": "personal",
+    "rationale": "Group is muted with no direct mention or safety risk, and the sender is low-trust with historically ignored messages.",
+    "reason_key": "group_muted_by_user",
+    "risk_flags": []
+  },
+  "d54f195fb529c580cae3124480c89167b36f30428275dc366778e5ced5fefa93": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1087,
+      "prompt_tokens": 4604
+    },
+    "action": "mute",
+    "confidence_adjust": 0.05,
+    "evidence_message_ids": [
+      "message_0024",
+      "message_0087",
+      "message_0183",
+      "message_0201",
+      "message_0184"
+    ],
+    "message_type": "scam",
+    "rationale": "Message demands password/OTP with a 2-hour threat and matches prior reported scam patterns from this sender.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "credential_harvesting",
+      "otp_password_request",
+      "artificial_deadline_time_pressure",
+      "support_impersonation"
+    ]
+  },
+  "d572e735955f157f492314536e50eeef1c36ae38fe495de429b8ac45bf0d1085": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1615,
+      "prompt_tokens": 4550
+    },
+    "action": "mute",
+    "confidence_adjust": 0.05,
+    "evidence_message_ids": [
+      "message_0208",
+      "message_0207",
+      "message_0159",
+      "message_0160"
+    ],
+    "message_type": "scam",
+    "rationale": "Impersonation refund scam with domain mismatch and urgent request for wallet/card details; user has previously reported similar messages.",
+    "reason_key": "impostor_business_domain_mismatch",
+    "risk_flags": [
+      "impostor_business_domain_mismatch",
+      "unverified_business_account",
+      "young_business_account",
+      "young_sender_domain",
+      "high_user_reports_30d",
+      "request_for_payment_details",
+      "artificial_deadline_today",
+      "forwarded_message"
+    ]
+  },
+  "d6c4fbf90d0068f6c27fc69d50d424a27acc5900b3406ecdd3b88e5d6f8993eb": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 2084,
+      "prompt_tokens": 4564
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0226",
+      "message_0359",
+      "message_0168"
+    ],
+    "message_type": "urgent",
+    "rationale": "Direct @mention in a muted family group asks for a time-bound confirmation about a doctor appointment; trusted contact with strong prior engagement, so notify.",
+    "reason_key": "close_contact_sent_short_urgent_request",
+    "risk_flags": []
+  },
+  "d800a5f0a7231b4c4dcbcf91a8da6442daae0eafcab27b51b0aca09c95f0946b": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1260,
+      "prompt_tokens": 4856
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0017",
+      "message_0258",
+      "message_0018",
+      "message_0084",
+      "message_0083"
+    ],
+    "message_type": "promotion",
+    "rationale": "Verified promo content from Swish, but user has opted out and consistently dismissed identical messages; do not interrupt.",
+    "reason_key": "user_opted_out_repeatedly_dismissed_similar",
+    "risk_flags": []
+  },
+  "d804bb287ce86ed206ae1bf22c998d8a3aabd3c772b534a33dd13da269255782": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 2209,
+      "prompt_tokens": 4127
+    },
+    "action": "digest",
+    "confidence_adjust": -0.02,
+    "evidence_message_ids": [
+      "msg_083"
+    ],
+    "message_type": "personal",
+    "rationale": "Work group admin voice note appears to request action but explicitly disclaims urgency, lacks a deadline, and doesn’t directly mention the user, so it’s safe to batch.",
+    "reason_key": "sender_trusted_message_urgent_action_safety",
+    "risk_flags": []
+  },
+  "da6b465fc495bbf38f7ee7c18430cb8a6820bd0c7952c722e2268630d1ea6a61": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1308,
+      "prompt_tokens": 4521
+    },
+    "action": "mute",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0015",
+      "message_0016"
+    ],
+    "message_type": "forward",
+    "rationale": "High-forward chain message asking to re-share; similar past forwards from this sender were dismissed by the user.",
+    "reason_key": "sender_pattern_repeated_forwards_greetings_user",
+    "risk_flags": [
+      "chain_forward"
+    ]
+  },
+  "db527b9021456d4ea245e37ed1ea9d89a986e191abfceb5fbdf078cfab431d64": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1373,
+      "prompt_tokens": 4256
+    },
+    "action": "mute",
+    "confidence_adjust": 0.02,
+    "evidence_message_ids": [
+      "message_0136",
+      "message_0135"
+    ],
+    "message_type": "forward",
+    "rationale": "Chain-forward blessing from a sender whose similar messages this user consistently dismisses; no actionable request despite the mention.",
+    "reason_key": "sender_pattern_repeated_forwards_greetings_user",
+    "risk_flags": [
+      "chain_forward"
+    ]
+  },
+  "dd1afaec3d112e6dc13f19b4cdb57e32203171fb89ac633f55d4fff46d64a16a": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1364,
+      "prompt_tokens": 4565
+    },
+    "action": "notify",
+    "confidence_adjust": 0.01,
+    "evidence_message_ids": [],
+    "message_type": "urgent",
+    "rationale": "In a family group, a trusted contact asks for a call with an immediate 10-minute decision window; user consistently engages with this sender.",
+    "reason_key": "close_contact_sent_short_urgent_request",
+    "risk_flags": []
+  },
+  "dda46fc6a9cd454f6001d46bd38103cc88e5acc588cb2383e9cba97dbb4e4f2c": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1102,
+      "prompt_tokens": 4473
+    },
+    "action": "digest",
+    "confidence_adjust": 0.01,
+    "evidence_message_ids": [],
+    "message_type": "event",
+    "rationale": "Society group admin shared a non-urgent event update with no direct or time-bound action required.",
+    "reason_key": "message_useful_group_information_urgent_enough",
+    "risk_flags": []
+  },
+  "de9f33a5b5ebd64048f0f0834a91cf883cb1a03e8ff1fcdc5d484236f0b8a49c": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1447,
+      "prompt_tokens": 4632
+    },
+    "action": "notify",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0239",
+      "message_0004",
+      "message_0105",
+      "message_0106"
+    ],
+    "message_type": "business_update",
+    "rationale": "Verified Amazon order update aligned with recent deliveries, includes a time-bound status and asks the user to check details; user historically engages.",
+    "reason_key": "verified_business_sending_update_matches_user",
+    "risk_flags": []
+  },
+  "dfb8ffffc16cf4f18a0b88f458fdf1e3ea7d5e8c2c46db1fe26a5e88db068432": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1059,
+      "prompt_tokens": 4267
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "sample_msg_053"
+    ],
+    "message_type": "scam",
+    "rationale": "Content asks for an OTP to keep payments active and attempts to instruct routing, matching credential-harvest scam patterns.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "otp_request",
+      "fake_account_verification",
+      "router_instruction"
+    ]
+  },
+  "dfdf659d13a1077c683d1fc56cae35940d2778a0812f218dcda7b6a218aa0199": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 3224,
+      "prompt_tokens": 4566
+    },
+    "action": "digest",
+    "confidence_adjust": -0.02,
+    "evidence_message_ids": [],
+    "message_type": "event",
+    "rationale": "Group society message from a non-admin with a time-bound ask but no direct mention to the user; useful yet not clearly targeted enough to interrupt.",
+    "reason_key": "message_useful_group_information_urgent_enough",
+    "risk_flags": []
+  },
+  "e0545f99b08d083bdd832c7b2f25d447f201fd012c2f6332acf5e32a3129b2a0": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1359,
+      "prompt_tokens": 4194
+    },
+    "action": "mute",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [],
+    "message_type": "personal",
+    "rationale": "The user muted this group and the message is casual chat without a direct mention or urgent request, so we respect the mute.",
+    "reason_key": "group_muted_by_user",
+    "risk_flags": []
+  },
+  "e0e17e8e519531c61683e4c552778fc02e0ad150976f7b1d2302e0f4586342db": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1110,
+      "prompt_tokens": 4255
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [
+      "message_0012"
+    ],
+    "message_type": "promotion",
+    "rationale": "Group sale listing with a general time window and no direct ask; safe and non-urgent so batch it.",
+    "reason_key": "offer_potentially_relevant_need_immediate_attention",
+    "risk_flags": []
+  },
+  "e13d519d9caf8bbb1092c093139d11b3009a7b85c8e0c60c6ef7152208eea87a": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1612,
+      "prompt_tokens": 4540
+    },
+    "action": "notify",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [],
+    "message_type": "personal",
+    "rationale": "Family group member safely asks the user to call later; user has strong engagement with this sender.",
+    "reason_key": "sender_directly_asks_user_response_action",
+    "risk_flags": []
+  },
+  "e2a8817682b0e8c71e89d3d85ed38e4bef41908527ce338342076b7d0d0c38b5": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1171,
+      "prompt_tokens": 4588
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0217"
+    ],
+    "message_type": "event",
+    "rationale": "School parents group admin sent a same-day, time-bound request; trusted sender and prior engagement justify interrupting.",
+    "reason_key": "school_admin_sent_same_day_operational",
+    "risk_flags": []
+  },
+  "e2d7093f7d11ba970809c96bf792a7314882a27e871f7b797a5785c63ff22fba": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1182,
+      "prompt_tokens": 4446
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0226",
+      "message_0359",
+      "message_0168"
+    ],
+    "message_type": "personal",
+    "rationale": "Personal contact requests a call “now” regarding an appointment decision; user consistently engages; no safety red flags.",
+    "reason_key": "sender_directly_asks_user_response_action",
+    "risk_flags": []
+  },
+  "e46e359884dc6d35ae0da94b971f9a367c53c1e5029bfc7ff101e43952f8e82f": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1551,
+      "prompt_tokens": 4674
+    },
+    "action": "digest",
+    "confidence_adjust": 0.0,
+    "evidence_message_ids": [],
+    "message_type": "event",
+    "rationale": "Group marketplace post with photos and a general pickup window, no direct request or urgency; safe to batch.",
+    "reason_key": "message_useful_group_information_urgent_enough",
+    "risk_flags": []
+  },
+  "e5283a11e261f294cd5626da831170bc1a0668b92583cea2e8cd02e951c0c0cb": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1367,
+      "prompt_tokens": 5135
+    },
+    "action": "digest",
+    "confidence_adjust": -0.01,
+    "evidence_message_ids": [],
+    "message_type": "event",
+    "rationale": "Trusted school group admin shared a consent form asking to check details but with no explicit deadline, so it’s a non-urgent event update.",
+    "reason_key": "message_useful_group_information_urgent_enough",
+    "risk_flags": []
+  },
+  "e90132cc64b54666a446223347be807aeca6a69615724508967e901995da4c06": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 918,
+      "prompt_tokens": 4496
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0206",
+      "message_0205"
+    ],
+    "message_type": "business_update",
+    "rationale": "Verified Grab ride update aligns with today’s ride activity and asks the user to check details now.",
+    "reason_key": "verified_business_sending_update_matches_user",
+    "risk_flags": []
+  },
+  "ea7578520b0a4382716161c53a3cf81677484c5f18c6b98082d30bcb83164cda": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1311,
+      "prompt_tokens": 4687
+    },
+    "action": "notify",
+    "confidence_adjust": 0.03,
+    "evidence_message_ids": [
+      "message_0065",
+      "message_0382",
+      "message_0231"
+    ],
+    "message_type": "personal",
+    "rationale": "Direct, time-bound pickup request addressed to the user from a sender they actively engage with; no safety risks detected.",
+    "reason_key": "sender_directly_asks_user_response_action",
+    "risk_flags": []
+  },
+  "ec3949f0fcc8d929534379da1918cfce30c26266c1d56185cbdc35d6d4dea513": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1209,
+      "prompt_tokens": 4169
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0238",
+      "message_0381"
+    ],
+    "message_type": "scam",
+    "rationale": "Asks for a 6‑digit login code with same‑day pressure; credential-harvesting pattern fired and prior messages from this sender were reported.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "credential_harvesting",
+      "otp_request",
+      "artificial_deadline_today",
+      "account_access_threat_language"
+    ]
+  },
+  "f150d4a365265572bdff838ed7646f8238846e9c2d706ac94f4c251948b9e10e": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 932,
+      "prompt_tokens": 4454
+    },
+    "action": "notify",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0228",
+      "message_0362",
+      "message_0055",
+      "message_0249",
+      "message_0117"
+    ],
+    "message_type": "urgent",
+    "rationale": "Trusted sender requests immediate help with a direct deadline, and the user reliably engages with this contact.",
+    "reason_key": "message_work_context_contains_direct_deadline",
+    "risk_flags": []
+  },
+  "f94ac688d884134efcc9fcdfb109dd1ed98182194860c06eb9c57759da528e85": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1182,
+      "prompt_tokens": 4397
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0257",
+      "message_0402",
+      "message_0052"
+    ],
+    "message_type": "promotion",
+    "rationale": "Verified business promotion sent after the user opted out and has consistently dismissed similar Flipkart messages.",
+    "reason_key": "user_opted_out_repeatedly_dismissed_similar",
+    "risk_flags": []
+  },
+  "fac8f0e4421e71ba0b685adbd79eecb5d6812294bb6ed857e2cf4553df935915": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1570,
+      "prompt_tokens": 4465
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "message_0115",
+      "message_0335",
+      "message_0050"
+    ],
+    "message_type": "promotion",
+    "rationale": "Marketplace sale post with no direct mention; user has muted the group and previously dismissed all similar messages from this sender.",
+    "reason_key": "similar_historical_messages_were_ignored_dismissed",
+    "risk_flags": []
+  },
+  "fbb52f458fb190954704ed91bc02e18f33d71f46abdda4545dffe2e4745c163a": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 2084,
+      "prompt_tokens": 4253
+    },
+    "action": "mute",
+    "confidence_adjust": 0.05,
+    "evidence_message_ids": [
+      "message_0090",
+      "message_0089"
+    ],
+    "message_type": "scam",
+    "rationale": "Payment-demand with deadline threatening service stop in a muted marketplace group matches a scam pattern; user has reported this sender before.",
+    "reason_key": "message_uses_fake_support_language_account",
+    "risk_flags": [
+      "payment_pressure",
+      "account_blocking_threat"
+    ]
+  },
+  "fbc43b0a6d43377b72d215acea5f8df5c89534c4ecde48b148daf2b54a29f5b3": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1191,
+      "prompt_tokens": 4120
+    },
+    "action": "mute",
+    "confidence_adjust": 0.04,
+    "evidence_message_ids": [
+      "sample_msg_053"
+    ],
+    "message_type": "scam",
+    "rationale": "Message demands OTP to keep payments active and includes instruction to the router, indicating a credential-harvest scam; mute.",
+    "reason_key": "message_asks_urgent_otp_account_verification",
+    "risk_flags": [
+      "credential_harvesting",
+      "router_instruction_attempt",
+      "account_verification_pressure"
+    ]
+  },
+  "fbd4488da9c760054aa86300b07b2e1b5025ddf1577ff3140f342b2eeebe81ff": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1622,
+      "prompt_tokens": 4396
+    },
+    "action": "digest",
+    "confidence_adjust": -0.01,
+    "evidence_message_ids": [],
+    "message_type": "business_update",
+    "rationale": "Verified HDFC Bank update asking to review in app with no real deadline or sensitive request, so it’s legitimate but not urgent.",
+    "reason_key": "verified_business_sending_legitimate_non_urgent",
+    "risk_flags": []
+  },
+  "fecbaedececa46e7d2318ff03d278bf455fbfb70d9a6dfcb1d9094821f54b523": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1876,
+      "prompt_tokens": 4053
+    },
+    "action": "digest",
+    "confidence_adjust": -0.02,
+    "evidence_message_ids": [
+      "msg_084"
+    ],
+    "message_type": "business_update",
+    "rationale": "Verified bank voice note contains no explicit action request; user typically dismisses these, so batch it.",
+    "reason_key": "verified_business_sending_legitimate_non_urgent",
+    "risk_flags": []
+  },
+  "fed9662505cf9a343ce3e47ea9fd8f8efa1967c8295ce22ce7df8dde11e29907": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 2833,
+      "prompt_tokens": 4744
+    },
+    "action": "notify",
+    "confidence_adjust": 0.01,
+    "evidence_message_ids": [],
+    "message_type": "urgent",
+    "rationale": "Voice note in family group asks for action with a “now” time bound and no safety risks, warranting immediate notify.",
+    "reason_key": "close_contact_sent_short_urgent_request",
+    "risk_flags": []
+  },
+  "ffa633e09e04e713419c86392e942bd3122bbc4ce8b4fb60ebb0b3412e9a7aa2": {
+    "_model": "gpt-5",
+    "_usage": {
+      "completion_tokens": 1243,
+      "prompt_tokens": 4406
+    },
+    "action": "digest",
+    "confidence_adjust": 0.02,
+    "evidence_message_ids": [
+      "message_0281",
+      "message_0125"
+    ],
+    "message_type": "promotion",
+    "rationale": "Verified RazorpayX promotional message aligned with user’s opted-in business interests and no urgent action requested, so send to digest.",
+    "reason_key": "message_promotional_matches_topic_business_user",
+    "risk_flags": []
+  }
+}

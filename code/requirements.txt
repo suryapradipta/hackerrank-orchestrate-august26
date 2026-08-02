@@ -1,0 +1,7 @@
+# Pinned to versions verified importable under the Python 3.8.1 interpreter
+# available in the evaluation environment. Do not upgrade without re-verifying
+# 3.8 compatibility.
+openai==2.2.0
+pillow==10.4.0
+pillow-avif-plugin==1.6.0
+python-dotenv==1.0.1
