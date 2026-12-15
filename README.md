@@ -1,130 +1,56 @@
-# HackerRank Orchestrate
+# Message Notification Router
 
-Starter repository for the **HackerRank Orchestrate** 24-hour hackathon.
+**Ranked 25 / 1,983 (top 1.3%) in HackerRank Orchestrate, August 2026**, a 24-hour AI hackathon.
 
-## Message Notification Router
+An AI router for WhatsApp that decides, for every incoming message (text, image posters, voice notes), whether to
+**notify** the user now, put it in a **digest**, or **mute** it. Each decision comes with a message type, a reason
+from a fixed list, a calibrated confidence and the supporting history.
 
-Build an AI-powered system for WhatsApp that decides which messages deserve immediate attention, which should wait, and which should be muted.
+## Results
 
-The system must reason over multimodal messages, including text messages, image posters/screenshots, and voice notes.
+Scored against the 30 solved samples:
 
-WhatsApp is noisy. A user can receive family chats, society notices, school updates, co-worker messages, business account promotions, image posters, voice notes, and scams in the same message stream. Treating every message the same creates two bad outcomes: important messages get missed, and unwanted or risky messages interrupt the user.
+| Action accuracy | Message type | Reason exact-match | Evidence F1 | Brier score ↓ |
+|---|---|---|---|---|
+| **0.967** | 0.833 | 0.667 | 0.494 | 0.0480 |
 
-Read [`problem_statement.md`](./problem_statement.md) for the full task spec, input/output schema, allowed values, and submission format.
+- **Prompt injection:** 5 / 5 injection messages muted as scams.
+- **Safety rules** are covered by 9 regression tests ([`code/evaluation/test_safety.py`](code/evaluation/test_safety.py)).
+- **Ablation study** measuring what each component contributes ([`code/evaluation/ablation.py`](code/evaluation/ablation.py)).
 
----
+## How it works
 
-## Repository Layout
-
-```text
-.
-├── AGENTS.md                         # Rules for AI coding tools + transcript logging
-├── problem_statement.md              # Full challenge statement
-├── README.md                         # You are here
-└── dataset/
-    ├── messages.csv                  # Messages to route
-    ├── output.csv                    # Blank submission template
-    ├── sample_messages.csv           # Solved examples
-    ├── users.csv                     # User notification behavior
-    ├── groups.csv                    # Group metadata
-    ├── group_members.csv             # User-group relationships
-    ├── business_accounts.csv         # Business sender metadata
-    ├── user_business_history.csv     # User-business history
-    ├── message_history.csv           # Historical messages
-    ├── message_events.csv            # User reactions to historical messages
-    ├── images.csv                    # Image IDs and media file paths
-    ├── voice_notes.csv               # Voice note IDs and media file paths
-    ├── daily_notification_summary.csv
-    └── media/
-        ├── images/
-        └── audio/
+```
+CSVs ─┐
+      ├─► [A] feature engine ─► dossier ─► [B] LLM judge ─► draft ─► [C] arbiter ─► output.csv
+media ┘    (pure Python)        (JSON)     (gpt-5, strict schema)    (safety wins)
 ```
 
----
+The LLM sits between deterministic code on both sides:
 
-## What You Need to Build
+- **[A] Feature engine** (pure Python) joins 12 CSVs into a per-message dossier: sender reputation, engagement,
+  business trust, group context, do-not-disturb state and surface signals.
+- **[B] LLM judge** reads the dossier with the message fenced as untrusted content. A strict JSON schema makes the
+  reason a closed list, so the model cannot invent one.
+- **[C] Arbiter** applies five deterministic safety overrides (injection, impostor business, credential harvesting,
+  chain forwards, opt-outs) that no prompt change or model regression can bypass.
 
-For every row in `dataset/messages.csv`, produce one row in `output.csv` with:
+The full write-up (design decisions, dataset findings, ablation, determinism, output contract) is in
+**[`code/README.md`](code/README.md)**.
 
-| Column | Meaning |
-|---|---|
-| `message_id` | Incoming message ID |
-| `action` | One of `notify`, `digest`, or `mute` |
-| `message_type` | Best-fit message category |
-| `reason` | Short human-readable explanation |
-| `confidence` | Number from `0` to `1` |
-| `evidence_message_ids` | Historical message IDs used as evidence; write `none` if there is no useful evidence |
+## Run it
 
-Your system should make personalized decisions using the provided message, user, group, business, media, and historical interaction data.
-For image and voice-note messages, `images.csv` and `voice_notes.csv` only provide file paths; your system should inspect the media files themselves.
+```bash
+python3 -m pip install -r code/requirements.txt
+echo "OPENAI_API_KEY=sk-..." > .env   # gitignored
+python3 code/main.py
+```
 
----
+See [`code/README.md`](code/README.md#2-run) for all options.
 
-## Suggested Workflow
+## The challenge
 
-1. Inspect `dataset/sample_messages.csv` to understand the expected output format.
-2. Load `dataset/messages.csv` and all relevant context files.
-3. Build your routing system using any approach: LLMs, retrieval, rules, classifiers, agents, or hybrids.
-4. Write predictions to `output.csv`.
-5. Evaluate your approach on the solved sample rows before submitting.
+Starter repository, dataset and problem statement by HackerRank: [`problem_statement.md`](problem_statement.md),
+original README in [`STARTER_README.md`](STARTER_README.md).
 
-You may use any language or runtime. Python, JavaScript, and TypeScript are all reasonable choices.
-
----
-
-## Requirements
-
-Your solution must:
-
-- be runnable from the terminal
-- read the provided files from `dataset/`
-- produce a valid `output.csv`
-- include one prediction for every `message_id` in `dataset/messages.csv`
-- not use organizer-only files or hardcoded labels
-
-If you use API keys or secrets, read them from environment variables. Never hardcode secrets in the repo.
-
----
-
-## Evaluation
-
-Your `output.csv` will be compared against hidden ground-truth labels.
-
-The scoring will consider:
-
-- correctness of `action`
-- correctness of `message_type`
-- usefulness and consistency of `reason`
-- whether `evidence_message_ids` point to relevant historical messages
-- reasonable confidence calibration
-
-Strong systems will combine retrieval, structured metadata, behavioral history, safety checks, OCR/ASR handling, and contextual reasoning.
-
----
-
-## Chat Transcript Logging
-
-This repo includes an [`AGENTS.md`](./AGENTS.md) file for AI coding tools. It asks compatible tools to append conversation summaries to:
-
-| Platform | Path |
-|---|---|
-| macOS / Linux | `$HOME/hackerrank_orchestrate_august26/log.txt` |
-| Windows | `%USERPROFILE%\hackerrank_orchestrate_august26\log.txt` |
-
-Upload this log as your chat transcript at submission time. Do not paste secrets into the chat.
-
----
-
-## Submission
-
-Submit the following files as instructed by HackerRank:
-
-1. **Code zip**: full runnable solution, prompts/configs, README, and any evaluation files.
-2. **Predictions CSV**: final `output.csv` for all rows in `dataset/messages.csv`.
-3. **Chat transcript**: the `log.txt` described above.
-
-Before submitting, confirm:
-
-- `output.csv` has one row per row in `dataset/messages.csv`.
-- `output.csv` has the exact required columns in the exact required order.
-- Your runnable code and setup instructions are included in `code.zip`.
+Built by [I Nyoman Surya Pradipta](https://www.linkedin.com/in/suryapradipta).
